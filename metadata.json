@@ -1,0 +1,8 @@
+{
+  "name": "Zero Hour: Veyra",
+  "description": "A 2.5D open-world neo-noir crime and conspiracy adventure set in the coastal city of Veyra, featuring enterable interiors, investigative evidence files, an in-game phone, pursuit chases, motorcycles, police headquarters, and a military camp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
